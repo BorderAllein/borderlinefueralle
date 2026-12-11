@@ -41,8 +41,8 @@ A6.push({
 });
 
 A6.push({
-  slug: 'dbt-therapeut-finden', cat: 'hilfe', publishedAt: '2026-12-16', title: 'DBT Therapeut finden: Therapeutenlandkarte, Zertifizierung und der Weg zum Platz', readMin: 7,
-  desc: 'DBT Therapeut finden bei Borderline: Wie die Therapeutenlandkarte des Dachverbands DBT funktioniert, was zertifiziert heißt, welche Rolle Sprechstunde und 116117 spielen und worauf die Leitlinie achtet.',
+  slug: 'dbt-therapeut-finden', cat: 'hilfe', publishedAt: '2026-12-16', cta: 'Therapie braucht Zeit, und oft gibt es Wartezeit. Wenn Du dazwischen Struktur und Begleitung im Alltag suchst, die Therapie nicht ersetzt: Die Angebote von CoGether setzen genau dort an. <b>Sven</b> (Gründer, systemischer Coach und Mentor) und <b>Angie</b> (Wegbegleiterin und Mentorin) begleiten Menschen im Alltag.', title: 'DBT Therapeut finden: Landkarte, Zertifikat, Platz', readMin: 7,
+  desc: 'DBT Therapeut finden bei Borderline: Therapeutenlandkarte, DDBT-Zertifizierung und Weg zum Platz über Sprechstunde und 116117, mit Checkliste.',
   short: 'Wer einen DBT Therapeuten finden möchte, kann die Therapeutenlandkarte des Dachverbands DBT nutzen: Sie zeigt zertifizierte DBT-Therapeutinnen und -Therapeuten sowie ambulante und stationäre Angebote. Der Verband vermittelt keine Plätze. Den Zugang zur Behandlung klärst Du über die psychotherapeutische Sprechstunde und die 116117.',
   sections: [
     ['dbt', 'Warum gezielt nach DBT suchen?', `<p>Die S3-Leitlinie empfiehlt eine strukturierte, borderline-spezifische Psychotherapie bei Behandelnden, die in der Methode fortgebildet sind und Supervision erhalten. Steht selbstverletzendes Verhalten im Vordergrund, sollen DBT oder MBT angeboten werden. Die DBT besteht laut DGPPN-Portal aus Einzel- und Gruppentherapie mit Fertigkeitentraining und dauert je nach Schwere etwa ein bis drei Jahre (<a href="/artikel/therapieformen-dbt-schematherapie-mbt-tfp/">Therapieformen im Vergleich</a>).</p>`],
@@ -56,9 +56,10 @@ A6.push({
 <table><tr><th>Baustein</th><th>Anforderung laut DDBT</th></tr>
 <tr><td><b>Beruf</b></td><td>Approbation als psychologische Psychotherapeutin oder Kinder- und Jugendlichenpsychotherapeut, Facharzt für Psychiatrie und Psychotherapie, Kinder- und Jugendpsychiatrie oder Psychosomatische Medizin, oder Zusatztitel Psychotherapie.</td></tr>
 <tr><td><b>Theorie</b></td><td>Sechs Bausteine zu je 16 Unterrichtseinheiten: Basis I und II, Standard-DBT Aufbau sowie Skills I bis III.</td></tr>
-<tr><td><b>Supervidierter Einzelfall</b></td><td>Überwiegend ambulante DBT-Einzeltherapie über mindestens ein Jahr mit mindestens 17 Supervisionsstunden, videogestützt; dazu mindestens ein Supervisionsworkshop.</td></tr>
+<tr><td><b>Supervidierter Einzelfall</b></td><td>Überwiegend ambulante DBT-Einzeltherapie über mindestens ein Jahr, videogestützt, mit insgesamt mindestens 17 Supervisionsstunden, davon 5 Stunden in Form eines Supervisionsworkshops.</td></tr>
+<tr><td><b>Konsultationsteam</b></td><td>Teilnahme an einem (Online-)Konsultationsteam über die Dauer des supervidierten Falls; es muss mindestens 14-tägig stattfinden.</td></tr>
 <tr><td><b>Skillsgruppe</b></td><td>Leitung einer Skillsgruppe über ein halbes Jahr (einmal pro Woche) oder drei Monate (zweimal pro Woche) mit vier Supervisionsstunden.</td></tr>
-<tr><td><b>Prüfung</b></td><td>Halbstündiges Abschlussgespräch mit zwei DBT-Supervisoren (Falldarstellung mit Videosegmenten, Fachgespräch) und eine als adhärent bewertete Aufnahme einer ganzen DBT-Sitzung.</td></tr>
+<tr><td><b>Prüfung</b></td><td>Halbstündiges Abschlussgespräch mit zwei DBT-Supervisoren (Falldarstellung mit Videosegmenten, Fachgespräch) und eine von einem unabhängigen Rater als adhärent eingestufte Aufnahme einer ganzen DBT-Sitzung (Rating).</td></tr>
 <tr><td><b>Gültigkeit</b></td><td>Drei Jahre, verlängerbar um drei Jahre bei Teilnahme an einem DBT-Netzwerktreffen.</td></tr></table>
 <p>Das Zertifikat sagt etwas über die DBT-Qualifikation aus, nicht darüber, ob die Praxis gerade Plätze frei hat oder Kassenpatientinnen aufnimmt. Das klärst Du direkt mit der Praxis.</p>`],
     ['weg', 'Der Weg zum Platz', `<ol class="steps"><li><b>Landkarte nutzen</b> und passende Praxen oder Einrichtungen in Deiner Nähe notieren.</li><li><b>Sprechstunde</b> vereinbaren: online über psychotherapiesuche.116117.de oder über die Terminservicestelle <b>116117</b>. Sie vermittelt innerhalb einer Woche einen Termin, der höchstens vier Wochen in der Zukunft liegen darf (KBV). Details: <a href="/artikel/therapieplatz-finden/">Therapieplatz finden</a>.</li><li><b>Praxis anfragen</b>, ob sie DBT anbietet und freie Plätze hat. Ob und wie eine Praxis DBT im Rahmen ihrer Kassenzulassung anbietet, klärt die Praxis selbst.</li></ol>`],
@@ -104,8 +105,8 @@ A6.push({
 });
 
 A6.push({
-  slug: 'nachteilsausgleich-studium-borderline', cat: 'arbeit-recht', publishedAt: '2026-12-21', title: 'Nachteilsausgleich im Studium bei psychischer Erkrankung und Borderline: Antrag, Nachweise, Beratung', readMin: 7,
-  desc: 'Nachteilsausgleich im Studium bei psychischer Erkrankung wie Borderline: Wie der Antrag läuft, welche Nachweise gelten, wer berät und welche Rechte Studierende laut Deutschem Studierendenwerk haben.',
+  slug: 'nachteilsausgleich-studium-borderline', cat: 'arbeit-recht', publishedAt: '2026-12-21', cta: 'Studieren mit Beeinträchtigung heißt oft auch, Struktur, Selbstführung und Grenzen zu lernen. Dabei begleitet CoGether im Alltag, ohne Beratung der Hochschule oder Therapie zu ersetzen: <b>Sven</b> (Gründer, systemischer Coach und Mentor) und <b>Angie</b> (Wegbegleiterin und Mentorin).', title: 'Nachteilsausgleich im Studium bei Borderline', readMin: 7,
+  desc: 'Nachteilsausgleich im Studium bei psychischer Erkrankung: Antrag, Nachweise und Beratung nach Angaben des Deutschen Studierendenwerks, mit Checkliste.',
   short: 'Studierende mit Beeinträchtigung haben laut Deutschem Studierendenwerk einen Rechtsanspruch auf Nachteilsausgleich bei Prüfungen. Der Antrag ist in der Regel formlos und geht an Prüfungsausschuss oder Prüfungsamt, mit ärztlichem Attest oder psychotherapeutischer Stellungnahme. Frühe Beratung bei Beauftragten oder Studierendenwerk hilft.',
   sections: [
     ['recht', 'Was ist ein Nachteilsausgleich im Studium?', `<p>Hochschulen haben nach dem Deutschen Studierendenwerk (DSW) dafür zu sorgen, dass behinderte und chronisch kranke Studierende in ihrem Studium nicht benachteiligt werden (§ 2 Abs. 4 HRG). Es besteht ein Rechtsanspruch auf Nachteilsausgleich bei studienbegleitenden und abschließenden Leistungsnachweisen. Gemeint sind veränderte Prüfungs- oder Studienbedingungen, nicht niedrigere Anforderungen. Das DSW nennt als Beispiele modifizierte Prüfungsformen, die Verlegung von Praktika oder Ausnahmen bei Anwesenheitspflichten. Das gilt auch bei psychischen Beeinträchtigungen.</p>`],
@@ -133,4 +134,6 @@ A6.push({
   related: ['gdb-schwerbehindertenausweis-borderline', 'wartezeit-therapieplatz-ueberbruecken', 'krankengeld-borderline-aussteuerung'],
 });
 
-module.exports = { A6 };
+const { A7 } = require('./articles7.cjs');
+const DROP = A7.map((x) => x.slug);
+module.exports = { A6: A6.filter((x) => !DROP.includes(x.slug)).concat(A7) };
