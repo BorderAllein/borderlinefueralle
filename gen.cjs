@@ -10,6 +10,12 @@ const { A4 } = require('./content/articles4.cjs');
 const { A5 } = require('./content/articles5.cjs');
 const { A6 } = require('./content/articles6.cjs');
 const A = A1.concat(A2, A3, A4, A5, A6).filter((a) => !a.publishedAt || a.publishedAt <= today).sort((x, y) => (x.publishedAt || '2026-11-09').localeCompare(y.publishedAt || '2026-11-09'));
+const IMG = {
+  'borderline-mythen': 'Viele blasse Kreise und ein klarer Ring in Teal und Sand auf dunkelblauem Grund, Sinnbild für das Einordnen von Mythen',
+  'dbt-therapeut-finden': 'Netz aus verbundenen Punkten mit einem hervorgehobenen Punkt in Sand, Sinnbild für die Therapeutensuche',
+  'krankengeld-borderline-aussteuerung': 'Ring aus 78 Strichen, sechs davon in Sand, in der Mitte die Zahl 78 und das Wort Wochen',
+  'nachteilsausgleich-studium-borderline': 'Sechs Stufen in Teal und eine gestrichelte Ausgleichslinie in Sand, Sinnbild für Nachteilsausgleich',
+};
 const PUB = (a) => a.publishedAt || '2026-11-09';
 const dDe = (d) => d.split('-').reverse().join('.');
 const plain = (h) => h.replace(/<\/(p|li|tr|h2|h3|div)>/g, '\n').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/[ \t]+/g, ' ').replace(/\n\s*\n+/g, '\n').trim();
@@ -50,13 +56,13 @@ function layout({ p, title, desc, schema = [], noindex = false, body, article = 
 <meta name="description" content="${esc(desc)}">
 ${noindex ? '<meta name="robots" content="noindex">\n' : '<meta name="robots" content="index, follow, max-image-preview:large">\n'}<meta name="author" content="Redaktion ${BRAND}"><meta property="og:locale" content="de_DE"><meta property="og:type" content="${article ? 'article' : 'website'}">${article ? `<meta property="article:published_time" content="${article.pub}"><meta property="article:modified_time" content="${article.mod}"><meta property="article:section" content="${esc(article.section)}">` : ''}<meta property="og:site_name" content="${BRAND}">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}">
-<meta property="og:image" content="${B}/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${BRAND}: Wissen zur Borderline-Persönlichkeitsstörung"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="${article && article.img ? article.img : B + '/assets/og.png'}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${BRAND}: Wissen zur Borderline-Persönlichkeitsstörung"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0E2A47">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="${url}"><link rel="alternate" hreflang="de" href="${url}"><link rel="alternate" type="application/rss+xml" title="${BRAND}" href="${B}/feed.xml">
 <link rel="preload" href="/assets/fonts/manrope-600-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/sourcesans3-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts.css?v=1">
-<link rel="stylesheet" href="/assets/site.css?v=6"><link rel="stylesheet" href="/assets/test.css?v=1"><link rel="stylesheet" href="/assets/fx.css?v=2">
+<link rel="stylesheet" href="/assets/site.css?v=6"><link rel="stylesheet" href="/assets/test.css?v=1"><link rel="stylesheet" href="/assets/fx.css?v=3">
 <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })}</script>
 <script src="/assets/site.js?v=1" defer></script><script src="/assets/fx.js?v=1" defer></script>
 </head>
@@ -183,15 +189,16 @@ for (const a of A) {
   const bc = [['/', 'Start'], [`/thema/${c.slug}/`, c.name], [`/artikel/${a.slug}/`, a.title]];
   const rel = a.related.map((s) => artBy[s]).filter(Boolean);
   layout({
-    p: `/artikel/${a.slug}/`, title: `${a.title} | ${BRAND}`, desc: a.desc, article: { pub: PUB(a), mod: a.updated || PUB(a), section: c.name, slug: a.slug },
+    p: `/artikel/${a.slug}/`, title: `${a.title} | ${BRAND}`, desc: a.desc, article: { pub: PUB(a), mod: a.updated || PUB(a), section: c.name, slug: a.slug, img: IMG[a.slug] ? B + '/assets/img/' + a.slug + '.jpg' : null },
     schema: [bcSchema(bc),
-      { '@type': 'Article', headline: a.title, description: a.desc, inLanguage: 'de-DE', datePublished: PUB(a), dateModified: a.updated || PUB(a), articleSection: c.name, image: B + '/assets/og.png', isAccessibleForFree: true, wordCount: plain(a.sections.map((x) => x[2]).join(' ')).split(/\s+/).length, keywords: [a.title, c.name, 'Borderline', 'Borderline-Persönlichkeitsstörung'].join(', '), speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.short p'] }, author: { '@id': B + '/#org' }, publisher: { '@id': B + '/#org' }, mainEntityOfPage: `${B}/artikel/${a.slug}/`, about: { '@type': 'MedicalCondition', name: 'Borderline-Persönlichkeitsstörung (emotional instabile Persönlichkeitsstörung)' }, citation: a.sources.map((s) => s.u) },
+      { '@type': 'Article', headline: a.title, description: a.desc, inLanguage: 'de-DE', datePublished: PUB(a), dateModified: a.updated || PUB(a), articleSection: c.name, image: IMG[a.slug] ? B + '/assets/img/' + a.slug + '.jpg' : B + '/assets/og.png', isAccessibleForFree: true, wordCount: plain(a.sections.map((x) => x[2]).join(' ')).split(/\s+/).length, keywords: [a.title, c.name, 'Borderline', 'Borderline-Persönlichkeitsstörung'].join(', '), speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.short p'] }, author: { '@id': B + '/#org' }, publisher: { '@id': B + '/#org' }, mainEntityOfPage: `${B}/artikel/${a.slug}/`, about: { '@type': 'MedicalCondition', name: 'Borderline-Persönlichkeitsstörung (emotional instabile Persönlichkeitsstörung)' }, citation: a.sources.map((s) => s.u) },
       { '@type': 'FAQPage', mainEntity: a.faq.map(([q, an]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: an } })) },
       ...(HOWTO[a.slug] ? [{ '@type': 'HowTo', name: HOWTO[a.slug][0], step: HOWTO[a.slug][1].map(([n, t], i) => ({ '@type': 'HowToStep', position: i + 1, name: n, text: t })) }] : [])],
     body: `<section class="ph"><div class="wrap">${crumbs(bc)}<span class="eyebrow">${c.name}</span><h1>${esc(a.title)}</h1><div class="meta"><span><b>Redaktion</b> ${BRAND}</span><span>Veröffentlicht: <time datetime="${PUB(a)}">${dDe(PUB(a))}</time></span><span>Aktualisiert: <time datetime="${a.updated || PUB(a)}">${dDe(a.updated || PUB(a))}</time></span><span>${a.readMin} Min. Lesezeit</span></div></div></section>
 <div class="wrap layout">
   <article class="prose">
     <div class="short"><b>Kurz gesagt</b><p>${esc(a.short)}</p></div>
+    ${IMG[a.slug] ? '<figure class="fig"><img src="/assets/img/' + a.slug + '.jpg" width="1672" height="941" alt="' + esc(IMG[a.slug]) + '" fetchpriority="high"></figure>' : ''}
     ${kbox}
     ${a.sections.map(([id, h, html]) => `<h2 id="${id}">${esc(h)}</h2>${html}`).join('\n')}
     <h2 id="fragen">Häufige Fragen</h2>

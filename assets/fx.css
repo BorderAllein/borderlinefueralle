@@ -53,3 +53,5 @@
 @media(max-width:640px){.hero__fx .a{left:auto;right:4%}.mq__t{animation-duration:34s}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.mq__t{flex-wrap:wrap;width:auto}}
 @media print{.hero__fx,.rp,.totop,.mq{display:none}}
+
+.fig{margin:0 0 1.6rem}.fig img{width:100%;height:auto;border-radius:3px;border:1px solid var(--line)}
