@@ -8,7 +8,8 @@ const today = new Date().toISOString().slice(0, 10);
 const { A3 } = require('./content/articles3.cjs');
 const { A4 } = require('./content/articles4.cjs');
 const { A5 } = require('./content/articles5.cjs');
-const A = A1.concat(A2, A3, A4, A5).filter((a) => !a.publishedAt || a.publishedAt <= today).sort((x, y) => (x.publishedAt || '2026-11-09').localeCompare(y.publishedAt || '2026-11-09'));
+const { A6 } = require('./content/articles6.cjs');
+const A = A1.concat(A2, A3, A4, A5, A6).filter((a) => !a.publishedAt || a.publishedAt <= today).sort((x, y) => (x.publishedAt || '2026-11-09').localeCompare(y.publishedAt || '2026-11-09'));
 const PUB = (a) => a.publishedAt || '2026-11-09';
 const dDe = (d) => d.split('-').reverse().join('.');
 const plain = (h) => h.replace(/<\/(p|li|tr|h2|h3|div)>/g, '\n').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/[ \t]+/g, ' ').replace(/\n\s*\n+/g, '\n').trim();
@@ -73,7 +74,7 @@ ${noindex ? '<meta name="robots" content="noindex">\n' : '<meta name="robots" co
 </div></header>
 ${article ? '<div class="rp" aria-hidden="true"><i></i></div>' : ''}
 <main id="main">
-${body}
+${article ? body.replace(/href="(https:\/\/cogether\.de[^"#]*)(#[^"]*)?"/g, (m, u, h) => 'href="' + u + (u.includes('?') ? '&' : '?') + 'utm_source=borderlinefueralle&utm_medium=artikel&utm_campaign=' + article.slug + (h || '') + '"') : body}
 </main>
 ${NL_OFF.includes(p) ? '' : NEWSLETTER}
 <footer class="ft"><div class="wrap">
@@ -100,7 +101,7 @@ const bcSchema = (arr) => ({ '@type': 'BreadcrumbList', itemListElement: arr.map
 const card = (a) => `<a class="art" href="/artikel/${a.slug}/"><span class="art__c">${catBy[a.cat].name}</span><h3>${esc(a.title)}</h3><p>${esc(a.short.split('. ')[0].replace(/\.$/, ''))}.</p><small>${a.readMin} Min. Lesezeit</small></a>`;
 const faqHtml = (arr) => `<div class="faq">${arr.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>`;
 const band = (h, t, btn, href) => `<section class="sec"><div class="wrap"><div class="band"><div><h2>${h}</h2><p>${t}</p></div><a class="btn btn--s" href="${href}">${btn}</a></div></div></section>`;
-const kbox = '<div class="kbox"><p><b>Wenn es Dir gerade nicht gut geht:</b> Telefonseelsorge <b>116 123</b> (kostenfrei) · Notruf <b>112</b> · Ärztlicher Bereitschaftsdienst <b>116 117</b>. <a href="/krise/">Weitere Hilfen</a></p></div>';
+const kbox = '<div class="kbox"><p><b>Wenn es Dir gerade nicht gut geht:</b> Telefonseelsorge <b>116 123</b> oder <b>0800 111 0 111</b> (kostenfrei) · Notruf <b>112</b> · Ärztlicher Bereitschaftsdienst <b>116 117</b>. <a href="/krise/">Weitere Hilfen</a></p></div>';
 
 /* ---------- START ---------- */
 const topQ = ['was-ist-borderline', 'borderline-symptome', 'borderline-verlauf-heilbar', 'borderline-angehoerige', 'therapieplatz-finden', 'gdb-schwerbehindertenausweis-borderline'].map((s) => artBy[s]).filter(Boolean);
@@ -173,7 +174,7 @@ const CG_EXTRA = {
 };
 const cgBlock = (a) => {
   const ex = (CG_EXTRA[a.cat] || []).map(([u, l]) => `<a href="${u}" rel="noopener">${l}</a>`).join('');
-  return `<section class="cgblock"><h2 style="margin-top:2rem">Wie es weitergehen kann</h2><p>Wissen ist ein Anfang. Wenn Du im Alltag begleitet werden möchtest: <b>Sven</b> (Gründer von CoGether, systemischer Coach und Mentor) und <b>Angie</b> (Wegbegleiterin und Mentorin) bieten bei CoGether Coaching und Mentoring an. Coaching ist keine Therapie und ersetzt keine ärztliche oder psychotherapeutische Behandlung.</p><div class="box"><b>Podcast Border Allein.</b> Sven spricht im Podcast <a href="https://borderallein.de/podcast/" rel="noopener">Border Allein</a> aus eigener Erfahrung zum Thema Borderline. Das ersetzt keine Behandlung.</div><div class="cgl"><a href="${CG}/" rel="noopener">CoGether</a><a href="${COACH}" rel="noopener">Sven bei CoGether</a><a href="https://borderallein.de/podcast/" rel="noopener">Podcast Border Allein</a>${ex}</div></section>`;
+  return `<section class="cgblock"><h2 style="margin-top:2rem">Wie es weitergehen kann</h2><p>Wissen ist ein Anfang. Wenn Du im Alltag begleitet werden möchtest: <b>Sven</b> (Gründer von CoGether, systemischer Coach und Mentor) und <b>Angie</b> (Wegbegleiterin und Mentorin) bieten bei CoGether Coaching und Mentoring an. Coaching ist keine Therapie und ersetzt keine ärztliche oder psychotherapeutische Behandlung.</p><div class="box"><b>Podcast Border Allein.</b> Sven spricht im Podcast <a href="https://borderallein.de/podcast/" rel="noopener">Border Allein</a> aus eigener Erfahrung zum Thema Borderline. Das ersetzt keine Behandlung.</div><p><a class="btn" href="${CG}/coaching/" rel="noopener">Mehr zur Begleitung bei CoGether</a></p><div class="cgl"><a href="${CG}/" rel="noopener">CoGether</a><a href="${COACH}" rel="noopener">Sven bei CoGether</a><a href="https://borderallein.de/podcast/" rel="noopener">Podcast Border Allein</a>${ex}</div></section>`;
 };
 
 /* ---------- ARTIKEL ---------- */
@@ -182,7 +183,7 @@ for (const a of A) {
   const bc = [['/', 'Start'], [`/thema/${c.slug}/`, c.name], [`/artikel/${a.slug}/`, a.title]];
   const rel = a.related.map((s) => artBy[s]).filter(Boolean);
   layout({
-    p: `/artikel/${a.slug}/`, title: `${a.title} | ${BRAND}`, desc: a.desc, article: { pub: PUB(a), mod: a.updated || PUB(a), section: c.name },
+    p: `/artikel/${a.slug}/`, title: `${a.title} | ${BRAND}`, desc: a.desc, article: { pub: PUB(a), mod: a.updated || PUB(a), section: c.name, slug: a.slug },
     schema: [bcSchema(bc),
       { '@type': 'Article', headline: a.title, description: a.desc, inLanguage: 'de-DE', datePublished: PUB(a), dateModified: a.updated || PUB(a), articleSection: c.name, image: B + '/assets/og.png', isAccessibleForFree: true, wordCount: plain(a.sections.map((x) => x[2]).join(' ')).split(/\s+/).length, keywords: [a.title, c.name, 'Borderline', 'Borderline-Persönlichkeitsstörung'].join(', '), speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.short p'] }, author: { '@id': B + '/#org' }, publisher: { '@id': B + '/#org' }, mainEntityOfPage: `${B}/artikel/${a.slug}/`, about: { '@type': 'MedicalCondition', name: 'Borderline-Persönlichkeitsstörung (emotional instabile Persönlichkeitsstörung)' }, citation: a.sources.map((s) => s.u) },
       { '@type': 'FAQPage', mainEntity: a.faq.map(([q, an]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: an } })) },
