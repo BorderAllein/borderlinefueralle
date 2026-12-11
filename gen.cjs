@@ -62,7 +62,7 @@ ${noindex ? '<meta name="robots" content="noindex">\n' : '<meta name="robots" co
 <link rel="canonical" href="${url}"><link rel="alternate" hreflang="de" href="${url}"><link rel="alternate" type="application/rss+xml" title="${BRAND}" href="${B}/feed.xml">
 <link rel="preload" href="/assets/fonts/manrope-600-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/sourcesans3-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts.css?v=1">
-<link rel="stylesheet" href="/assets/site.css?v=6"><link rel="stylesheet" href="/assets/test.css?v=1"><link rel="stylesheet" href="/assets/fx.css?v=3">
+<link rel="stylesheet" href="/assets/site.css?v=6"><link rel="stylesheet" href="/assets/test.css?v=1"><link rel="stylesheet" href="/assets/fx.css?v=4">
 <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })}</script>
 <script src="/assets/site.js?v=1" defer></script><script src="/assets/fx.js?v=1" defer></script>
 </head>

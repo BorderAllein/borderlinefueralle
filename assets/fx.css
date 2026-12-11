@@ -55,3 +55,5 @@
 @media print{.hero__fx,.rp,.totop,.mq{display:none}}
 
 .fig{margin:0 0 1.6rem}.fig img{width:100%;height:auto;border-radius:3px;border:1px solid var(--line)}
+
+.callout{margin:1.4rem 0;padding:1rem 1.3rem;border-left:4px solid var(--accent);background:var(--soft);border-radius:3px}.callout p{margin:0 0 .4rem;font:600 1.05rem/1.5 var(--head);color:var(--navy)}.callout small{font:400 .85rem var(--body);color:var(--mute)}
