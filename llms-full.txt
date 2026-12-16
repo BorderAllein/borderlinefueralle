@@ -1229,3 +1229,75 @@ A: In der S3-Leitlinie, bei Krankenkassen wie AOK und TK, beim DGPPN-Portal und 
 - MSD Manual, Ausgabe für Patienten: Borderline-Persönlichkeitsstörung (Stand Jan. 2026): https://www.msdmanuals.com/de/heim/psychische-gesundheitsst%C3%B6rungen/pers%C3%B6nlichkeitsst%C3%B6rungen/borderline-pers%C3%B6nlichkeitsst%C3%B6rung-bpd
 - neurologen-und-psychiater-im-netz.org (DGPPN): Borderline-Störung: https://www.neurologen-und-psychiater-im-netz.org/psychiatrie-psychosomatik-psychotherapie/stoerungen-erkrankungen/borderline-stoerung/
 - Gesundheitsportal Österreich: Emotional instabile Persönlichkeitsstörung (Stand 18.10.2022): https://www.gesundheit.gv.at/krankheiten/psyche/borderline.html
+
+---
+
+## DBT Therapeut finden: Landkarte, Zertifikat, Platz
+
+URL: https://xn--borderlinefralle-tzb.de/artikel/dbt-therapeut-finden/
+Kategorie: Hilfe finden
+Veröffentlicht: 2026-12-16
+
+Kurz gesagt: Wer einen DBT Therapeuten finden möchte, kann die Therapeutenlandkarte des Dachverbands DBT nutzen: Sie zeigt zertifizierte DBT-Therapeutinnen und -Therapeuten sowie ambulante und stationäre Angebote. Der Verband vermittelt keine Plätze. Den Zugang zur Behandlung klärst Du über die psychotherapeutische Sprechstunde und die 116117.
+
+### Warum gezielt nach DBT suchen?
+Die S3-Leitlinie empfiehlt eine strukturierte, borderline-spezifische Psychotherapie bei Behandelnden, die in der Methode fortgebildet sind und Supervision erhalten. Steht selbstverletzendes Verhalten im Vordergrund, sollen DBT oder MBT angeboten werden. Die DBT besteht laut DGPPN-Portal aus Einzel- und Gruppentherapie mit Fertigkeitentraining und dauert je nach Schwere etwa ein bis drei Jahre ( Therapieformen im Vergleich ).
+
+### Die Therapeutenlandkarte des Dachverbands DBT
+Der Dachverband DBT e. V. widmet sich der Förderung und Qualitätssicherung der DBT. Auf seiner Therapeutenlandkarte finden Betroffene laut Verband zertifizierte DBT-Therapeutinnen und -Therapeuten sowie ambulante und stationäre DBT-Stationen und -Einrichtungen. Die Einträge lassen sich nach Land, Bundesland und Behandlungszielgruppe filtern; eine Liste erscheint beim Scrollen im Seitenbalken. Die Filter funktionieren am besten in der Desktop-Ansicht.
+ Wichtig: Der Verband bietet keine Beratung für Betroffene an und vermittelt keine Therapieplätze. Er verweist auf die Krankenkasse, die Kassenärztliche Vereinigung und im Notfall auf die zuständige Klinik. Für Austausch von Betroffenen für Betroffene nennt er seine DBT-Peer-Coaches.
+
+### Vier Wege zur DBT im Vergleich
+Eigene Aufbereitung aus den genannten Quellen:
+ Weg Das bekommst Du Grenzen 
+ Therapeutenlandkarte des DDBT Zertifizierte DBT-Therapeutinnen und -Therapeuten sowie ambulante und stationäre Angebote, filterbar nach Bundesland und Zielgruppe Keine Beratung, keine Vermittlung von Plätzen, keine Aussage zu Wartezeiten (DDBT) 
+ Sprechstunde über 116117 Termin innerhalb einer Woche vermittelt, höchstens vier Wochen in der Zukunft; bei Bedarf Akutbehandlung mit bis zu 12 Gesprächen (KBV) Keine Garantie, dass die Praxis DBT anbietet 
+ DBT-Station oder Tagesklinik Strukturiertes, zeitlich begrenztes Programm; die AOK nennt etwa zehn Wochen. Laut Leitlinie vor allem bei Krisen oder in elektiven Programmen. Soll nach der Leitlinie die ambulante Behandlung einleiten, nicht ersetzen ( Klinik oder Tagesklinik ) 
+ Skillsgruppe vorab Steht keine strukturierte Einzeltherapie zur Verfügung, soll laut Leitlinie (Empfehlung 13) mit störungsspezifischen Gruppentherapien begonnen werden Ergänzt, ersetzt nicht die Einzeltherapie
+
+### Was bedeutet „DDBT-zertifiziert“ konkret?
+Der Dachverband beschreibt die Kriterien für die Zertifizierung als DBT-Therapeut öffentlich. Zweck ist der Nachweis, dass jemand nach den Grundlagen und Prinzipien der DBT mit Borderline-Patientinnen und -Patienten arbeiten kann, verbunden mit der Pflicht zur Weiterbildung. Die Kriterien im Überblick:
+ Baustein Anforderung laut DDBT 
+ Beruf Approbation als psychologische Psychotherapeutin oder Kinder- und Jugendlichenpsychotherapeut, Facharzt für Psychiatrie und Psychotherapie, Kinder- und Jugendpsychiatrie oder Psychosomatische Medizin, oder Zusatztitel Psychotherapie. 
+ Theorie Sechs Bausteine zu je 16 Unterrichtseinheiten: Basis I und II, Standard-DBT Aufbau sowie Skills I bis III. 
+ Supervidierter Einzelfall Überwiegend ambulante DBT-Einzeltherapie über mindestens ein Jahr, videogestützt, mit insgesamt mindestens 17 Supervisionsstunden, davon 5 Stunden in Form eines Supervisionsworkshops. 
+ Konsultationsteam Teilnahme an einem (Online-)Konsultationsteam über die Dauer des supervidierten Falls; es muss mindestens 14-tägig stattfinden. 
+ Skillsgruppe Leitung einer Skillsgruppe über ein halbes Jahr (einmal pro Woche) oder drei Monate (zweimal pro Woche) mit vier Supervisionsstunden. 
+ Prüfung Halbstündiges Abschlussgespräch mit zwei DBT-Supervisoren (Falldarstellung mit Videosegmenten, Fachgespräch) und eine von einem unabhängigen Rater als adhärent eingestufte Aufnahme einer ganzen DBT-Sitzung (Rating). 
+ Gültigkeit Drei Jahre, verlängerbar um drei Jahre bei Teilnahme an einem DBT-Netzwerktreffen. 
+ Das Zertifikat sagt etwas über die DBT-Qualifikation aus, nicht darüber, ob die Praxis gerade Plätze frei hat oder Kassenpatientinnen aufnimmt. Das klärst Du direkt mit der Praxis.
+
+### Der Weg zum Platz
+Landkarte nutzen und passende Praxen oder Einrichtungen in Deiner Nähe notieren.
+ Sprechstunde vereinbaren: online über psychotherapiesuche.116117.de oder über die Terminservicestelle 116117 . Sie vermittelt innerhalb einer Woche einen Termin, der höchstens vier Wochen in der Zukunft liegen darf (KBV). Details: Therapieplatz finden .
+ Praxis anfragen , ob sie DBT anbietet und freie Plätze hat. Ob und wie eine Praxis DBT im Rahmen ihrer Kassenzulassung anbietet, klärt die Praxis selbst.
+
+### Wenn es dauert
+Steht keine strukturierte Einzeltherapie zur Verfügung, soll nach der Leitlinie (Empfehlung 13) mit störungsspezifischen Gruppentherapien wie einem DBT-Skillstraining begonnen werden. Mehr zur Überbrückung: Wartezeit überbrücken . In akuter Gefahr: Notruf 112 , weitere Hilfen im Kasten oben.
+
+### Checkliste für das Erstgespräch
+Diese Fragen leiten wir aus Leitlinie und DDBT-Kriterien ab. Es sind Anregungen, keine Empfehlung für eine bestimmte Praxis.
+ Sind Sie DDBT-zertifiziert, und wann wurde das Zertifikat zuletzt verlängert?
+ Bieten Sie Einzeltherapie und ein Fertigkeitentraining in der Gruppe an, oder vermitteln Sie die Gruppe?
+ Erhalten Sie Supervision oder Intervision? (Die Leitlinie fordert das.)
+ Wie sind Krisen zwischen den Terminen geregelt? (Nach dem DGPPN-Portal gehören klare Therapievereinbarungen und telefonische Krisenintervention zur DBT.)
+ Wie lange dauert die Therapie voraussichtlich? (DGPPN-Portal: je nach Schwere etwa ein bis drei Jahre, mit Zeitplan zu Beginn.)
+ Wann ist ein Platz frei, und gibt es eine Warteliste für die Skillsgruppe?
+ Passend dazu: Borderline und emotionale Intensität bei CoGether zeigt, wie Begleitung im Alltag die Therapie ergänzen kann. Coaching ersetzt sie nicht.
+
+### Häufige Fragen
+F: Wie finde ich einen DBT Therapeuten in meiner Nähe?
+A: Über die Therapeutenlandkarte des Dachverbands DBT, kombiniert mit der Praxissuche der KBV (psychotherapiesuche.116117.de) und der Terminservicestelle 116117.
+F: Vermittelt der Dachverband DBT Therapieplätze?
+A: Nein. Er bietet laut eigener Angabe keine Beratung für Betroffene und vermittelt keine Plätze. Er verweist auf Krankenkasse und Kassenärztliche Vereinigung.
+F: Was bedeutet „DDBT-zertifiziert“?
+A: Nach den Kriterien des Dachverbands: Approbation oder Facharzttitel, sechs Theoriebausteine zu je 16 Einheiten, ein supervidierter Einzelfall über mindestens ein Jahr, die Leitung einer Skillsgruppe und eine Prüfung. Das Zertifikat gilt drei Jahre und ist verlängerbar.
+F: Ist jede DBT-Praxis zertifiziert?
+A: Nein. Die Zertifizierung ist freiwillig und wird vom Dachverband vergeben. Die Leitlinie verlangt, dass Behandelnde in der Methode fortgebildet sind und Supervision erhalten. Ein Zertifikat ist ein möglicher Nachweis, aber nicht der einzige.
+
+### Quellen
+- Dachverband DBT e. V.: DBT-Therapieangebote und Therapeutenlandkarte: https://dachverband-dbt.de/dbt-therapieangebote
+- Dachverband DBT e. V.: Zertifizierung zum DBT-Therapeuten (Kriterien): https://www.dachverband-dbt.de/zertifizierung_pruefung/zertifizierung/dbt-therapeut
+- AWMF: S3-Leitlinie Borderline-Persönlichkeitsstörung, Langfassung (PDF): https://register.awmf.org/assets/guidelines/038-015l_S3_Borderline-Persoenlichkeitsst%C3%B6rungen_2022-11-abgelaufen.pdf
+- neurologen-und-psychiater-im-netz.org (DGPPN): Borderline-Störung, Therapie: https://www.neurologen-und-psychiater-im-netz.org/psychiatrie-psychosomatik-psychotherapie/stoerungen-erkrankungen/borderline-stoerung/therapie/
+- Kassenärztliche Bundesvereinigung, 116117.de: Psychotherapie: https://www.116117.de/de/psychotherapie.php
