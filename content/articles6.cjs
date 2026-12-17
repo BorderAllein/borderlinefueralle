@@ -136,5 +136,6 @@ A6.push({
 });
 
 const { A7 } = require('./articles7.cjs');
-const DROP = A7.map((x) => x.slug);
-module.exports = { A6: A6.filter((x) => !DROP.includes(x.slug)).concat(A7) };
+const { A8 } = require('./articles8.cjs');
+const DROP = A7.concat(A8).map((x) => x.slug);
+module.exports = { A6: A6.filter((x) => !DROP.includes(x.slug)).concat(A7, A8) };
