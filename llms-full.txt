@@ -1301,3 +1301,76 @@ A: Nein. Die Zertifizierung ist freiwillig und wird vom Dachverband vergeben. Di
 - AWMF: S3-Leitlinie Borderline-Persönlichkeitsstörung, Langfassung (PDF): https://register.awmf.org/assets/guidelines/038-015l_S3_Borderline-Persoenlichkeitsst%C3%B6rungen_2022-11-abgelaufen.pdf
 - neurologen-und-psychiater-im-netz.org (DGPPN): Borderline-Störung, Therapie: https://www.neurologen-und-psychiater-im-netz.org/psychiatrie-psychosomatik-psychotherapie/stoerungen-erkrankungen/borderline-stoerung/therapie/
 - Kassenärztliche Bundesvereinigung, 116117.de: Psychotherapie: https://www.116117.de/de/psychotherapie.php
+
+---
+
+## Krankengeld bei Borderline: 78 Wochen und danach
+
+URL: https://xn--borderlinefralle-tzb.de/artikel/krankengeld-borderline-aussteuerung/
+Kategorie: Arbeit und Recht
+Veröffentlicht: 2026-12-18
+
+Kurz gesagt: Krankengeld wird wegen derselben Krankheit für längstens 78 Wochen innerhalb von drei Jahren gezahlt. Danach folgt die Aussteuerung. Wichtig sind drei Dinge, die viele nicht kennen: die Krankenversicherung danach (§ 188 SGB V), die Reha-Aufforderung der Krankenkasse mit zehn Wochen Frist (§ 51 SGB V) und das Arbeitslosengeld bei geminderter Leistungsfähigkeit (§ 145 SGB III).
+
+### Krankengeld bei psychischer Erkrankung: Wie lange?
+Nach § 48 Abs. 1 SGB V erhalten Versicherte Krankengeld ohne zeitliche Begrenzung, bei Arbeitsunfähigkeit wegen derselben Krankheit aber für längstens 78 Wochen innerhalb von je drei Jahren, gerechnet vom Tag des Beginns der Arbeitsunfähigkeit. Nach betanet sind die ersten sechs Wochen mit Entgeltfortzahlung in diese 78 Wochen eingerechnet. Das Ende des Anspruchs heißt Aussteuerung. Für psychische Erkrankungen gilt dieselbe Regel wie für alle Krankheiten.
+
+### Hinzutretende Krankheit und Ruhenszeiten
+Das Gesetz sagt in § 48 Abs. 1: „Tritt während der Arbeitsunfähigkeit eine weitere Krankheit hinzu, wird die Leistungsdauer nicht verlängert.“ Das ist für Menschen mit Borderline wichtig, weil häufig weitere Erkrankungen hinzukommen ( Borderline, ADHS, bipolar oder PTBS? ). Eine zusätzliche Diagnose, zum Beispiel eine Depression, schiebt das Ende der 78 Wochen also nicht hinaus. Nach Abs. 3 zählen außerdem Zeiten, in denen der Anspruch ruht oder das Krankengeld versagt wird, bei der Berechnung der Leistungsdauer mit.
+
+### Wann entsteht ein neuer Anspruch?
+Wer in den letzten drei Jahren wegen derselben Krankheit 78 Wochen Krankengeld bezogen hat, kann nach Beginn eines neuen Dreijahreszeitraums erneut Krankengeld erhalten, wenn er bei erneuter Arbeitsunfähigkeit mit Anspruch auf Krankengeld versichert ist und in der Zwischenzeit mindestens sechs Monate nicht wegen dieser Krankheit arbeitsunfähig war und erwerbstätig war oder der Arbeitsvermittlung zur Verfügung stand (§ 48 Abs. 2).
+
+### Ein Zeitstrahl zur Orientierung
+Eigene Rechnung nach § 48 SGB V, nur zur Veranschaulichung: Beginnt die Arbeitsunfähigkeit am 1. März 2027, endet die Entgeltfortzahlung (sechs Wochen) mit dem 11. April 2027, ab dem 12. April 2027 zahlt die Krankenkasse Krankengeld. Der letzte Tag der 78 Wochen ist der 27. August 2028, ab dem 28. August 2028 beginnt die Aussteuerung. Der Dreijahreszeitraum läuft bis zum 28. Februar 2030. Wie viele Wochen tatsächlich anzurechnen sind, hängt von Ruhenszeiten und der Frage ab, ob es dieselbe Krankheit ist; das beurteilt die Krankenkasse.
+
+### Die Reha-Aufforderung der Krankenkasse (§ 51 SGB V)
+Ist die Erwerbsfähigkeit nach ärztlichem Gutachten erheblich gefährdet oder gemindert, kann die Krankenkasse laut § 51 Abs. 1 eine Frist von zehn Wochen setzen, innerhalb der Du einen Antrag auf medizinische Rehabilitation oder Teilhabe am Arbeitsleben stellen musst. Stellst Du den Antrag nicht, entfällt nach Abs. 3 der Anspruch auf Krankengeld mit Ablauf der Frist. Wird der Antrag später gestellt, lebt der Anspruch auf Krankengeld mit dem Tag der Antragstellung wieder auf (§ 51 Abs. 3). Wenn ein solches Schreiben kommt: nicht liegen lassen, sondern innerhalb der Frist beraten lassen und handeln. Zu Reha und Antrag: Reha bei Borderline .
+
+### Krankenversicherung nach der Aussteuerung (§ 188 SGB V)
+Mit dem Krankengeld kann auch die Pflichtversicherung enden. Für diesen Fall regelt § 188 Abs. 4: Die Versicherung setzt sich als freiwillige Mitgliedschaft fort, es sei denn, das Mitglied erklärt innerhalb von zwei Wochen nach dem Hinweis der Krankenkasse seinen Austritt. Der Austritt wird nur wirksam, wenn eine anderweitige Absicherung im Krankheitsfall nachgewiesen wird. Praktisch heißt das: Du bleibst versichert, solange Du nicht ausdrücklich austrittst, aber Du solltest den Hinweis Deiner Krankenkasse lesen und die Frist von zwei Wochen kennen. Ob und wann Deine Pflichtversicherung endet, klärt Deine Krankenkasse im Einzelfall.
+
+### Arbeitslosengeld und Nahtlosigkeit (§ 145 SGB III)
+Nach § 145 SGB III hat Anspruch auf Arbeitslosengeld auch, wer wegen einer mehr als sechsmonatigen Minderung der Leistungsfähigkeit keine versicherungspflichtige Beschäftigung von mindestens 15 Wochenstunden unter den üblichen Bedingungen ausüben kann, solange eine verminderte Erwerbsfähigkeit im Sinne der Rentenversicherung nicht festgestellt ist. Diese Feststellung trifft die Rentenversicherung. Die Agentur für Arbeit fordert die betroffene Person auf, innerhalb eines Monats einen Antrag auf Leistungen zur medizinischen Rehabilitation oder zur Teilhabe am Arbeitsleben zu stellen; ohne Antrag ruht der Anspruch auf Arbeitslosengeld. Das schließt die Lücke zwischen Krankengeld und Rentenentscheidung, die Einzelheiten besprichst Du am besten mit der Agentur für Arbeit oder einer Sozialberatung.
+
+### Entscheidungshilfe: Wo stehe ich, was ist der nächste Schritt?
+Eigene Aufbereitung der genannten Quellen, keine Rechtsberatung:
+ Phase Was gilt Möglicher nächster Schritt 
+ Woche 1 bis 6 Entgeltfortzahlung durch den Arbeitgeber, auf die 78 Wochen angerechnet (betanet) Krankschreibung lückenlos halten. Wer innerhalb eines Jahres sechs Wochen arbeitsunfähig ist, dem muss der Arbeitgeber ein BEM anbieten (AOK). 
+ Woche 7 bis 78 Krankengeld, höchstens 78 Wochen in drei Jahren wegen derselben Krankheit; hinzutretende Krankheit verlängert nicht (§ 48 SGB V) Stufenweise Wiedereingliederung oder Reha besprechen (während der Wiedereingliederung zahlt Krankengeld oder Übergangsgeld, AOK). 
+ Brief der Krankenkasse zur Reha Frist von zehn Wochen für den Reha-Antrag, sonst entfällt das Krankengeld (§ 51 SGB V) Sofort beraten lassen, Antrag fristgerecht stellen. 
+ Absehbares Ende Rentenversicherung prüft zuerst Reha („Reha vor Rente“, DRV) Beratung bei der Rentenversicherung vor dem Ende des Krankengeldes. 
+ Nach 78 Wochen Aussteuerung; Versicherung setzt sich nach § 188 Abs. 4 SGB V als freiwillige Mitgliedschaft fort, wenn die Pflichtversicherung endet; Arbeitslosengeld nach § 145 SGB III möglich Frist von zwei Wochen für einen Austritt kennen; Agentur für Arbeit und Rentenversicherung früh einbeziehen.
+
+### Warum Krankengeldzeiten später noch zählen
+Für eine spätere Erwerbsminderungsrente gilt eine Wartezeit von fünf Jahren in der Rentenversicherung. Nach der Deutschen Rentenversicherung zählen dazu unter bestimmten Voraussetzungen auch Zeiten mit Krankengeld, Arbeitslosengeld oder Übergangsgeld. Mehr: Erwerbsminderungsrente: Voraussetzungen und Antrag . Wie die Rückkehr gelingen kann: Zurück in den Job .
+
+### Die Angst hinter der Krankschreibung
+Wer lange krank ist, kennt oft nicht nur die Fristen, sondern auch die Sorge davor. Sven hat dazu im Podcast Border Allein eine ganze Folge gemacht:
+ „Jeder hat das Recht krank zu sein – aber hat auch jeder das Recht, angstfrei krank zu sein?“
+ Sven, Beschreibung der Folge „Das Krankengeld und die Angst“ vom 12.01.2025, Podcast Border Allein . Persönliche Sicht, keine Rechtsauskunft.
+
+### Rechtzeitig beraten lassen
+Frag früh bei Deiner Krankenkasse nach, wie lange Dein Anspruch noch läuft, und nutze Sozialberatung oder unabhängige Teilhabeberatung für die Folgeschritte. Die Fristen hängen von Deinem Einzelfall ab. Für den Wiedereinstieg im Alltag findest Du bei CoGether Begleitung, die Behandlung nicht ersetzt (Link unten).
+ Keine Rechtsberatung. Dieser Artikel fasst Gesetz und Quellen zusammen. Hilfe in der Krise findest Du im Kasten oben.
+
+### Häufige Fragen
+F: Wie lange gibt es Krankengeld bei einer psychischen Erkrankung?
+A: Längstens 78 Wochen innerhalb von drei Jahren wegen derselben Krankheit, gerechnet ab Beginn der Arbeitsunfähigkeit (§ 48 SGB V).
+F: Verlängert eine zusätzliche Krankheit das Krankengeld?
+A: Nein. Tritt während der Arbeitsunfähigkeit eine weitere Krankheit hinzu, wird die Leistungsdauer nicht verlängert (§ 48 Abs. 1 SGB V).
+F: Was passiert, wenn die Krankenkasse mich zum Reha-Antrag auffordert?
+A: Die Krankenkasse kann eine Frist von zehn Wochen setzen. Wer den Antrag nicht stellt, verliert mit Ablauf der Frist den Anspruch auf Krankengeld (§ 51 SGB V). Lass Dich innerhalb der Frist beraten.
+F: Bin ich nach der Aussteuerung noch krankenversichert?
+A: Endet die Pflichtversicherung, setzt sich die Versicherung nach § 188 Abs. 4 SGB V als freiwillige Mitgliedschaft fort, es sei denn, Du erklärst innerhalb von zwei Wochen nach dem Hinweis der Krankenkasse den Austritt. Ob das in Deinem Fall zutrifft, klärt die Krankenkasse.
+F: Gibt es nach der Aussteuerung Arbeitslosengeld?
+A: Unter den Bedingungen des § 145 SGB III kann Arbeitslosengeld gezahlt werden, wenn die Leistungsfähigkeit länger als sechs Monate gemindert ist und keine verminderte Erwerbsfähigkeit festgestellt wurde. Die Agentur für Arbeit fordert dann einen Reha-Antrag.
+
+### Quellen
+- Gesetze im Internet: § 48 SGB V, Dauer des Krankengeldes: https://www.gesetze-im-internet.de/sgb_5/__48.html
+- Gesetze im Internet: § 51 SGB V, Wegfall des Krankengeldes, Antrag auf Leistungen zur Teilhabe: https://www.gesetze-im-internet.de/sgb_5/__51.html
+- Gesetze im Internet: § 188 SGB V, Beginn der freiwilligen Versicherung (Abs. 4): https://www.gesetze-im-internet.de/sgb_5/__188.html
+- Gesetze im Internet: § 145 SGB III, Minderung der Leistungsfähigkeit (Nahtlosigkeit): https://www.gesetze-im-internet.de/sgb_3/__145.html
+- betanet: Krankengeld, Kürzung und Aussteuerung: https://www.betanet.de/krankengeld-keine-zahlung.html
+- AOK: Stufenweise Wiedereingliederung in den Beruf nach Krankheit (27.06.2022): https://www.aok.de/pk/magazin/wohlbefinden/gesund-im-job/stufenweise-wiedereingliederung-in-den-beruf-nach-krankheit/
+- Deutsche Rentenversicherung: Erwerbsminderungsrenten (Stand 2026): https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Allgemeine-Informationen/Rentenarten-und-Leistungen/Erwerbsminderungsrente/erwerbsminderungsrente_node.html
