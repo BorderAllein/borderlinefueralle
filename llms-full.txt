@@ -1374,3 +1374,80 @@ A: Unter den Bedingungen des § 145 SGB III kann Arbeitslosengeld gezahlt werden
 - betanet: Krankengeld, Kürzung und Aussteuerung: https://www.betanet.de/krankengeld-keine-zahlung.html
 - AOK: Stufenweise Wiedereingliederung in den Beruf nach Krankheit (27.06.2022): https://www.aok.de/pk/magazin/wohlbefinden/gesund-im-job/stufenweise-wiedereingliederung-in-den-beruf-nach-krankheit/
 - Deutsche Rentenversicherung: Erwerbsminderungsrenten (Stand 2026): https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Allgemeine-Informationen/Rentenarten-und-Leistungen/Erwerbsminderungsrente/erwerbsminderungsrente_node.html
+
+---
+
+## Nachteilsausgleich im Studium bei Borderline
+
+URL: https://xn--borderlinefralle-tzb.de/artikel/nachteilsausgleich-studium-borderline/
+Kategorie: Arbeit und Recht
+Veröffentlicht: 2026-12-21
+
+Kurz gesagt: Studierende mit Beeinträchtigung haben laut Deutschem Studierendenwerk einen Rechtsanspruch auf Nachteilsausgleich bei Prüfungen. Der Antrag ist in der Regel formlos und geht an Prüfungsausschuss oder Prüfungsamt, mit ärztlichem Attest oder psychotherapeutischer Stellungnahme. Frühe Beratung bei Beauftragten oder Studierendenwerk hilft.
+
+### Was ist ein Nachteilsausgleich im Studium?
+Hochschulen haben nach dem Deutschen Studierendenwerk (DSW) dafür zu sorgen, dass behinderte und chronisch kranke Studierende in ihrem Studium nicht benachteiligt werden (§ 2 Abs. 4 HRG). Es besteht ein Rechtsanspruch auf Nachteilsausgleich bei studienbegleitenden und abschließenden Leistungsnachweisen. Gemeint sind veränderte Prüfungs- oder Studienbedingungen, nicht niedrigere Anforderungen. Das DSW nennt als Beispiele modifizierte Prüfungsformen, die Verlegung von Praktika oder Ausnahmen bei Anwesenheitspflichten. Das gilt auch bei psychischen Beeinträchtigungen.
+
+### So läuft der Antrag
+Der Antrag ist in der Regel formlos und schriftlich beim Prüfungsausschuss oder Prüfungsamt zu stellen, bei manchen Leistungsnachweisen auch direkt bei den Lehrenden.
+ Du benennst die gewünschten Modifikationen , begründest, warum sie erforderlich sind, und beschreibst die gesundheitliche Beeinträchtigung und ihre konkreten prüfungsrelevanten Auswirkungen.
+ Fristen gelten vor Ort. Melde Dich rechtzeitig vor der Prüfung bei Prüfungsamt oder Prüfenden. Kurzfristige, unvorhergesehene Einschränkungen können und müssen laut DSW, sofern organisatorisch möglich, auch kurzfristig bewilligt werden.
+
+### Welche Nachweise zählen?
+Das DSW nennt unter anderem:
+ Atteste von Fachärztinnen und Fachärzten, gegebenenfalls Stellungnahmen approbierter psychologischer Psychotherapeuten
+ Behandlungsberichte aus Krankenhaus oder Reha
+ Stellungnahmen von Reha-Trägern oder Bescheide der Eingliederungshilfe
+ Schwerbehindertenausweis oder Feststellungsbescheid des Versorgungsamtes ( Grad der Behinderung )
+ Stellungnahme der oder des Behindertenbeauftragten der Hochschule
+
+### Nachweise im Überblick
+Eigene Aufbereitung der Angaben des DSW:
+ Nachweis Wer stellt ihn aus? Wofür er sich eignet 
+ Attest Fachärztin oder Facharzt Beschreibt die Beeinträchtigung und ihre prüfungsrelevanten Auswirkungen 
+ Psychotherapeutische Stellungnahme Approbierte psychologische Psychotherapeutin oder Psychotherapeut Alternative oder Ergänzung zum Attest 
+ Behandlungsbericht Krankenhaus oder Reha-Einrichtung Belegt Verlauf und Behandlung 
+ Bescheid oder Stellungnahme Reha-Träger, Träger der Eingliederungshilfe Bestätigt Bedarf und Leistungen 
+ Schwerbehindertenausweis oder Feststellungsbescheid Versorgungsamt Nur eine von mehreren Möglichkeiten, kein Muss 
+ Stellungnahme der Behindertenbeauftragten Hochschule Stützt die Argumentation und die vorgeschlagenen Maßnahmen 
+ Ein krankheitsbedingter Rücktritt von einer Prüfung ist rechtlich etwas anderes als ein Nachteilsausgleich. Welcher Weg in Deiner Lage passt, klärt die Beratung vor Ort.
+
+### Gliederung für Deinen Antrag
+Aus den Angaben des DSW ergibt sich, was ein Antrag enthalten sollte. Diese Gliederung ist unsere Zusammenfassung, kein Rechtsmuster und kein Formular Deiner Hochschule:
+ Adressat und Betreff: Prüfungsausschuss oder Prüfungsamt, „Antrag auf Nachteilsausgleich“, Studiengang, Matrikelnummer.
+ Beeinträchtigung: kurz, sachlich, ohne Diagnosedetails, die Du nicht teilen möchtest. Entscheidend sind die prüfungsrelevanten Auswirkungen, etwa Konzentration, Belastbarkeit über längere Zeit, Fehlzeiten.
+ Gewünschte Modifikationen: konkret benennen, zum Beispiel eine andere Prüfungsform, ein anderer Termin, eine Verlegung eines Praktikums oder eine Ausnahme bei Anwesenheitspflichten.
+ Begründung der Erforderlichkeit: warum genau diese Maßnahme die Benachteiligung ausgleicht, ohne die fachlichen Anforderungen zu senken.
+ Nachweise als Anlage: fachärztliches Attest oder psychotherapeutische Stellungnahme, gegebenenfalls Berichte und die Stellungnahme der oder des Behindertenbeauftragten.
+
+### Checkliste: In dieser Reihenfolge
+Beratung bei Behindertenbeauftragten oder Studierendenwerk anfragen, bevor Du den Antrag schreibst.
+ Prüfungsordnung und Fristen Deiner Hochschule prüfen (die Fristen gelten laut DSW vor Ort).
+ Attest oder Stellungnahme bei Ärztin oder Therapeut anfragen, mit dem Hinweis, welche Auswirkungen es beschreiben soll.
+ Antrag entwerfen, in der Beratung gegenlesen lassen, rechtzeitig vor der Prüfung einreichen.
+ Bei kurzfristiger Verschlechterung sofort Prüfungsamt informieren (laut DSW sind kurzfristige Bewilligungen möglich, sofern organisatorisch machbar).
+ Der Stand der DSW-Seite ist 2023. Prüfe deshalb, ob Deine Hochschule aktuelle Regeln oder Formulare bereitstellt.
+
+### Nach dem Antrag: Struktur im Studienalltag
+Ein bewilligter Nachteilsausgleich ändert die Prüfungsbedingungen, nicht den Alltag drumherum: Lernphasen, Erschöpfung, Grenzen setzen und Hilfe annehmen. Dafür gibt es keine formale Regelung, aber Wissen und Begleitung. Bei CoGether findest Du Beiträge zu Burnout und Erschöpfung und zu Borderline und emotionaler Intensität . Wenn Du jemanden an Deiner Seite möchtest, kannst Du im Coaching-Angebot von CoGether ein unverbindliches Erstgespräch anfragen. Coaching ersetzt weder Therapie noch die Beratung Deiner Hochschule.
+
+### Beratung nutzen
+Das DSW rät, früh Kontakt zu den Behindertenbeauftragten der Hochschule oder zu den Beratungsstellen der Studierendenwerke aufzunehmen. Sie beraten zu Art und Umfang der nötigen Modifikationen und zum Verfahren, behandeln Angaben vertraulich und können Anträge fachlich unterstützen. Das DSW weist außerdem darauf hin, dass nach einer Entscheidung des OVG NRW bei einer diagnostizierten Prüfungsangst kein Anspruch auf Nachteilsausgleich bestehen kann, wenn die Leistungsfähigkeit dem Grunde nach vermindert ist; ein krankheitsbedingter Rücktritt kann dann rechtlich möglich sein. Lass Dich deshalb individuell beraten.
+ Keine Rechtsberatung. Hilfe in der Krise findest Du im Kasten oben. Wenn Du eine Behandlung suchst: Therapieplatz finden .
+
+### Häufige Fragen
+F: Habe ich als Studierende mit psychischer Erkrankung Anspruch auf Nachteilsausgleich?
+A: Das DSW nennt einen Rechtsanspruch auf Nachteilsausgleich bei Leistungsnachweisen für Studierende mit Beeinträchtigung. Ob er in Deinem Fall greift, klärt Hochschule und Beratung im Einzelfall.
+F: Wo beantrage ich den Nachteilsausgleich?
+A: In der Regel formlos schriftlich beim Prüfungsausschuss oder Prüfungsamt, bei manchen Leistungsnachweisen direkt bei den Lehrenden.
+F: Was muss in den Antrag auf Nachteilsausgleich?
+A: Die gewünschten Modifikationen, deren Erforderlichkeit und die gesundheitliche Beeinträchtigung mit ihren konkreten prüfungsrelevanten Auswirkungen, dazu Nachweise wie ein fachärztliches Attest (DSW).
+F: Wird beim Nachteilsausgleich die Prüfung leichter?
+A: Nein. Es geht um veränderte Bedingungen, nicht um niedrigere fachliche Anforderungen.
+F: Brauche ich dafür einen Schwerbehindertenausweis?
+A: Nein. Er ist nur einer von mehreren möglichen Nachweisen. Auch fachärztliche Atteste oder psychotherapeutische Stellungnahmen können genügen.
+
+### Quellen
+- Deutsches Studierendenwerk: Nachteilsausgleich, Antragsverfahren und Nachweise: https://www.studierendenwerke.de/themen/studieren-mit-behinderung/studium-und-pruefungen/nachteilsausgleiche/nachteilsausgleich-antragsverfahren-und-nachweise
+- Versorgungsmedizinische Grundsätze, Nr. 3.7: GdB bei Persönlichkeitsstörungen (Anlage zu § 2 VersMedV): https://versorgungsmedizinische-grundsaetze.de/Neurosen%20Pers%C3%B6nlichkeitsst%C3%B6rungen.html
+- betanet (beta Institut): Behinderung, GdB und Nachteilsausgleiche: https://www.betanet.de/depressionen-behinderung.html
