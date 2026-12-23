@@ -1451,3 +1451,40 @@ A: Nein. Er ist nur einer von mehreren möglichen Nachweisen. Auch fachärztlich
 - Deutsches Studierendenwerk: Nachteilsausgleich, Antragsverfahren und Nachweise: https://www.studierendenwerke.de/themen/studieren-mit-behinderung/studium-und-pruefungen/nachteilsausgleiche/nachteilsausgleich-antragsverfahren-und-nachweise
 - Versorgungsmedizinische Grundsätze, Nr. 3.7: GdB bei Persönlichkeitsstörungen (Anlage zu § 2 VersMedV): https://versorgungsmedizinische-grundsaetze.de/Neurosen%20Pers%C3%B6nlichkeitsst%C3%B6rungen.html
 - betanet (beta Institut): Behinderung, GdB und Nachteilsausgleiche: https://www.betanet.de/depressionen-behinderung.html
+
+---
+
+## Psychiatrische Institutsambulanz (PIA) bei Borderline
+
+URL: https://xn--borderlinefralle-tzb.de/artikel/psychiatrische-institutsambulanz-borderline/
+Kategorie: Hilfe finden
+Veröffentlicht: 2026-12-23
+
+Kurz gesagt: Wer lange auf einen Therapieplatz wartet oder mit einem Praxisangebot nicht auskommt, hat manchmal eine weitere Möglichkeit: die psychiatrische Institutsambulanz an einer Klinik. Was das Gesetz dazu sagt und wie Du den Kontakt vorbereitest, steht hier.
+
+### Was eine Institutsambulanz ist
+Psychiatrische Institutsambulanzen, kurz PIA, sind ambulante Behandlungsangebote an psychiatrischen Kliniken und an Allgemeinkrankenhäusern mit psychiatrischer Abteilung. Rechtsgrundlage ist § 118 SGB V . Dort steht, dass psychiatrische Krankenhäuser zur ambulanten psychiatrischen und psychotherapeutischen Versorgung ermächtigt werden.
+ Die Klinik muss laut Gesetz sicherstellen, dass die dafür nötigen Ärztinnen, Ärzte und nichtärztlichen Fachkräfte sowie die Einrichtungen bei Bedarf zur Verfügung stehen. Eine PIA ist also keine Praxis im üblichen Sinn, sondern ein Teil der Klinik.
+
+### Für wen sie gedacht ist
+Das Gesetz richtet die Behandlung auf Versicherte aus, die wegen Art, Schwere oder Dauer ihrer Erkrankung oder wegen zu großer Entfernung zu geeigneten Ärzten auf die Behandlung durch diese Krankenhäuser angewiesen sind. Eine Borderline-Persönlichkeitsstörung kann diese Kriterien erfüllen, etwa bei schwerem oder lang anhaltendem Verlauf. Ob das bei Dir zutrifft, entscheidet die Einrichtung im Einzelfall.
+ Wichtig. Die PIA ersetzt nicht den Notruf. In einer akuten Krise gelten die Hinweise im Kasten oben.
+
+### So bereitest Du den Erstkontakt vor
+Ruf in der Ambulanz Deiner Region an und frage, wie die Aufnahme abläuft und ob eine Überweisung nötig ist. Das ist von Einrichtung zu Einrichtung verschieden.
+ Halte Befunde, Entlassbriefe und eine Liste Deiner Medikamente bereit.
+ Schreib Dir vorher auf, was Du ändern möchtest. Das hilft im ersten Gespräch.
+ Frag, ob die Einrichtung strukturierte Programme für Borderline anbietet und wie lange die Wartezeit ist. Weitere Optionen findest Du im Artikel Wartezeit auf den Therapieplatz überbrücken .
+ Keine Rechtsberatung. Dieser Artikel fasst Gesetzestexte und Fachquellen zusammen. Ob und wie sie in Deinem Fall gelten, klären die zuständige Stelle oder eine unabhängige Beratung. Hilfe in der Krise findest Du im Kasten oben.
+
+### Häufige Fragen
+F: Brauche ich für die PIA eine Überweisung?
+A: Das regeln die Einrichtungen unterschiedlich. Frag bei der Ambulanz telefonisch nach, bevor Du hingehst.
+F: Übernimmt die Krankenkasse die Kosten?
+A: Die PIA ist Teil der gesetzlichen Krankenversicherung, die Rechtsgrundlage steht in § 118 SGB V. Ob im Einzelfall etwas anfällt, klärt die Einrichtung.
+F: Ist eine PIA dasselbe wie eine Tagesklinik?
+A: Nein. Die Institutsambulanz behandelt ambulant, in der Tagesklinik bist Du tagsüber auf Station. Mehr dazu im Artikel zu Klinik und Tagesklinik.
+
+### Quellen
+- Gesetze im Internet: § 118 SGB V, Psychiatrische Institutsambulanzen: https://www.gesetze-im-internet.de/sgb_5/__118.html
+- AWMF: S3-Leitlinie Borderline-Persönlichkeitsstörung (Reg.-Nr. 038-015, Version 2.0 vom 14.11.2022; Gültigkeit abgelaufen, in Überarbeitung): https://register.awmf.org/de/leitlinien/detail/038-015
