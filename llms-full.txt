@@ -1488,3 +1488,37 @@ A: Nein. Die Institutsambulanz behandelt ambulant, in der Tagesklinik bist Du ta
 ### Quellen
 - Gesetze im Internet: § 118 SGB V, Psychiatrische Institutsambulanzen: https://www.gesetze-im-internet.de/sgb_5/__118.html
 - AWMF: S3-Leitlinie Borderline-Persönlichkeitsstörung (Reg.-Nr. 038-015, Version 2.0 vom 14.11.2022; Gültigkeit abgelaufen, in Überarbeitung): https://register.awmf.org/de/leitlinien/detail/038-015
+
+---
+
+## Soziotherapie bei Borderline: Anspruch und Antrag
+
+URL: https://xn--borderlinefralle-tzb.de/artikel/soziotherapie-borderline/
+Kategorie: Behandlung
+Veröffentlicht: 2026-12-25
+
+Kurz gesagt: Soziotherapie hilft Menschen, die wegen einer schweren psychischen Erkrankung ihre Behandlung nicht allein organisieren können. Das Gesetz begrenzt sie auf höchstens 120 Stunden in drei Jahren. Hier steht, wofür sie gedacht ist und worauf es ankommt.
+
+### Wer Anspruch auf Soziotherapie hat
+Nach § 37a SGB V haben Versicherte Anspruch auf Soziotherapie, wenn sie wegen schwerer psychischer Erkrankung nicht in der Lage sind, ärztliche oder ärztlich verordnete Leistungen selbständig in Anspruch zu nehmen. Hinzu kommt eine zweite Bedingung: Die Soziotherapie muss Krankenhausbehandlung vermeiden oder verkürzen, oder eine Krankenhausbehandlung ist geboten, aber nicht ausführbar.
+ Der Anspruch besteht für höchstens 120 Stunden innerhalb von drei Jahren je Krankheitsfall.
+
+### Was Soziotherapie leistet
+Laut Gesetz umfasst sie die im Einzelfall erforderliche Koordinierung der verordneten Leistungen sowie Anleitung und Motivation zu deren Inanspruchnahme. Praktisch kann das heißen: Termine bei Ärztinnen und Therapeuten wahrnehmen, Anträge stellen, den Alltag so strukturieren, dass Behandlung möglich bleibt. Sie ersetzt keine Psychotherapie, sondern hilft, dass Behandlung ankommt.
+
+### Wie Du sie bekommst
+Soziotherapie wird ärztlich verordnet. Welche Fachrichtungen verordnen dürfen und welche Voraussetzungen gelten, legt der Gemeinsame Bundesausschuss in seiner Richtlinie fest. Sprich Deine Ärztin oder Deinen Psychiater darauf an und frag, ob die Praxis verordnen darf. Ob bei Dir eine Borderline-Erkrankung für den Anspruch ausreicht, hängt von der Schwere der Beeinträchtigung ab und wird im Einzelfall geprüft.
+ Keine Rechtsberatung. Dieser Artikel fasst Gesetzestexte und Fachquellen zusammen. Ob und wie sie in Deinem Fall gelten, klären die zuständige Stelle oder eine unabhängige Beratung. Hilfe in der Krise findest Du im Kasten oben.
+
+### Häufige Fragen
+F: Wie viele Stunden Soziotherapie gibt es?
+A: Höchstens 120 Stunden innerhalb von drei Jahren je Krankheitsfall (§ 37a SGB V).
+F: Ist Soziotherapie dasselbe wie Psychotherapie?
+A: Nein. Sie koordiniert die Behandlung und motiviert zur Teilnahme, sie ist keine Psychotherapie.
+F: Wer darf Soziotherapie verordnen?
+A: Das regelt die Richtlinie des Gemeinsamen Bundesausschusses. Frag in der Praxis nach, ob sie zur Verordnung berechtigt ist.
+
+### Quellen
+- Gesetze im Internet: § 37a SGB V, Soziotherapie: https://www.gesetze-im-internet.de/sgb_5/__37a.html
+- Gemeinsamer Bundesausschuss: Soziotherapie: https://www.g-ba.de/themen/veranlasste-leistungen/soziotherapie/
+- AWMF: S3-Leitlinie Borderline-Persönlichkeitsstörung (Reg.-Nr. 038-015, Version 2.0 vom 14.11.2022; Gültigkeit abgelaufen, in Überarbeitung): https://register.awmf.org/de/leitlinien/detail/038-015
